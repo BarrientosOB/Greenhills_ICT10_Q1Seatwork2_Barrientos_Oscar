@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    
+    <title>Skills Test</title>
+
+
+</head>
+<body>
+    <h1>Food Ordering System</h1>
+    
+    <h3>Menu:</h3>
+    <form>
+        <label for="menu1">Beef Manakeesh</label>
+        <input type="checkbox" id="menu1" value="150"><br>
+        <label for="menu2">Chicken Manakeesh</label>
+        <input type="checkbox" id="menu2" value="150"><br>
+        <label for="menu3">Beef Shawarma</label>
+        <input type="checkbox" id="menu3" value="200"><br>
+        <label for="menu3">Chicken Shawarma</label>
+        <input type="checkbox" id="menu4" value="200"><br>
+      
+    </form>
+
+    <h3>Contact Details:</h3>
+    <form>
+        <input type="text" id="Oscar" placeholder="Enter your name"><br>
+        <input type="text" id="Barrientos" placeholder="Enter your address"><br>
+        <input type="text" id="Panganiban" placeholder="Enter your number"><br>
+       <br>
+        <input type="button" value="Generate Message" py-click="ordering_form">
+        
+    </form>
+
+    <div id="yourname"></div>
+
+    <div id="output"></div>
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
